@@ -2,10 +2,10 @@
 ## Empirical Research Report
 
 **Route Corridor:** Delhi Indira Gandhi International (DEL) &rarr; Hyderabad Rajiv Gandhi International (HYD)  
-**Generated:** 2026-12-15 23:37:14  
+**Generated:** 2026-12-16 14:43:16  
 **Base Observation Date ($t_0$):** 2026-09-24  
-**Latest Observation Date ($t$):** 2026-12-15  
-**Net Airfare Price Movement:** +20.84%  
+**Latest Observation Date ($t$):** 2026-12-16  
+**Net Airfare Price Movement:** +2.02%  
 
 ---
 
@@ -95,6 +95,7 @@ The table below tracks day-over-day price evolution across observation dates:
 | 2026-12-13 | 96 | Rs. 13,615.48 | Rs. 13,442.23 | 138.87 | 141.11 | **125.75** | +25.75% |
 | 2026-12-14 | 90 | Rs. 13,452.71 | Rs. 13,114.02 | 146.07 | 144.83 | **128.89** | +28.89% |
 | 2026-12-15 | 98 | Rs. 12,646.26 | Rs. 12,520.16 | 132.91 | 134.97 | **120.84** | +20.84% |
+| 2026-12-16 | 24 | Rs. 19,099.83 | Rs. 18,905.86 | 113.75 | 114.43 | **102.02** | +2.02% |
 
 > **Methodology Notes:**
 > - **Dutot Index**: Ratio of arithmetic mean prices ($ar{P}_t / ar{P}_0 	imes 100$).
