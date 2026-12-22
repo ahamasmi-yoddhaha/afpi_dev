@@ -1,25 +1,29 @@
 scrape_timestamp,horizon,horizon_days,travel_date,origin,destination,airline,departure_time,arrival_time,duration_mins,stops,price_inr,source_portal,duration
-2026-12-16T14:42:45.347242,t+1,1,2026-12-17,DEL,HYD,IndiGo,1:30 PM,3:45 PM,135,0,14006.0,GoogleFlights-Aggregator,2 hr 15 min
-2026-12-16T14:42:45.347242,t+1,1,2026-12-17,DEL,HYD,IndiGo,7:45 PM,10:00 PM,135,0,14006.0,GoogleFlights-Aggregator,2 hr 15 min
-2026-12-16T14:42:45.347242,t+1,1,2026-12-17,DEL,HYD,IndiGo,9:00 PM,11:20 PM,140,0,14006.0,GoogleFlights-Aggregator,2 hr 20 min
-2026-12-16T14:42:45.347242,t+1,1,2026-12-17,DEL,HYD,Akasa Air,8:35 PM,10:55 PM,140,0,14553.0,GoogleFlights-Aggregator,2 hr 20 min
-2026-12-16T14:42:45.347242,t+1,1,2026-12-17,DEL,HYD,IndiGo,2:50 PM,5:05 PM,135,0,14783.0,GoogleFlights-Aggregator,2 hr 15 min
-2026-12-16T14:42:45.347242,t+1,1,2026-12-17,DEL,HYD,IndiGo,6:15 PM,8:30 PM,135,0,14783.0,GoogleFlights-Aggregator,2 hr 15 min
-2026-12-16T14:42:45.347242,t+1,1,2026-12-17,DEL,HYD,IndiGo,4:20 PM,6:35 PM,135,0,15608.0,GoogleFlights-Aggregator,2 hr 15 min
-2026-12-16T14:42:45.347242,t+1,1,2026-12-17,DEL,HYD,Air India,3:30 PM,5:45 PM,135,0,15905.0,GoogleFlights-Aggregator,2 hr 15 min
-2026-12-16T14:42:45.347242,t+1,1,2026-12-17,DEL,HYD,Air India,6:00 PM,8:15 PM,135,0,15905.0,GoogleFlights-Aggregator,2 hr 15 min
-2026-12-16T14:42:45.347242,t+1,1,2026-12-17,DEL,HYD,Air India,7:30 PM,9:45 PM,135,0,15905.0,GoogleFlights-Aggregator,2 hr 15 min
-2026-12-16T14:42:45.347242,t+1,1,2026-12-17,DEL,HYD,Air India,10:00 PM,12:15 AM+1,135,0,15905.0,GoogleFlights-Aggregator,2 hr 15 min
-2026-12-16T14:42:45.347242,t+1,1,2026-12-17,DEL,HYD,Air India,11:00 PM,1:15 AM+1,135,0,15905.0,GoogleFlights-Aggregator,2 hr 15 min
-2026-12-16T14:42:45.347242,t+1,1,2026-12-17,DEL,HYD,Akasa Air,2:20 PM,4:45 PM,145,0,16648.0,GoogleFlights-Aggregator,2 hr 25 min
-2026-12-16T14:42:45.347242,t+1,1,2026-12-17,DEL,HYD,IndiGo,4:55 AM,7:10 AM,135,0,18410.0,GoogleFlights-Aggregator,2 hr 15 min
-2026-12-16T14:42:45.347242,t+1,1,2026-12-17,DEL,HYD,IndiGo,11:45 AM,2:00 PM,135,0,18410.0,GoogleFlights-Aggregator,2 hr 15 min
-2026-12-16T14:42:45.347242,t+1,1,2026-12-17,DEL,HYD,IndiGo,10:30 PM,12:45 AM+1,135,0,18410.0,GoogleFlights-Aggregator,2 hr 15 min
-2026-12-16T14:42:45.347242,t+1,1,2026-12-17,DEL,HYD,Air India,2:00 PM,4:20 PM,140,0,18603.0,GoogleFlights-Aggregator,2 hr 20 min
-2026-12-16T14:42:45.347242,t+1,1,2026-12-17,DEL,HYD,IndiGo,2:20 AM,4:20 AM,120,0,23043.0,GoogleFlights-Aggregator,2 hr
-2026-12-16T14:42:45.347242,t+1,1,2026-12-17,DEL,HYD,IndiGo,6:30 AM,8:45 AM,135,0,23043.0,GoogleFlights-Aggregator,2 hr 15 min
-2026-12-16T14:42:45.347242,t+1,1,2026-12-17,DEL,HYD,IndiGo,8:50 AM,11:00 AM,130,0,23043.0,GoogleFlights-Aggregator,2 hr 10 min
-2026-12-16T14:42:45.347242,t+1,1,2026-12-17,DEL,HYD,IndiGo,10:00 AM,12:15 PM,135,0,23043.0,GoogleFlights-Aggregator,2 hr 15 min
-2026-12-16T14:42:45.347242,t+1,1,2026-12-17,DEL,HYD,Air India,7:05 AM,9:20 AM,135,0,26127.0,GoogleFlights-Aggregator,2 hr 15 min
-2026-12-16T14:42:45.347242,t+1,1,2026-12-17,DEL,HYD,Air India,9:35 AM,11:55 AM,140,0,34173.0,GoogleFlights-Aggregator,2 hr 20 min
-2026-12-16T14:42:45.347242,t+1,1,2026-12-17,DEL,HYD,Air India,11:30 AM,1:50 PM,140,0,34173.0,GoogleFlights-Aggregator,2 hr 20 min
+2026-12-22T10:37:22.495526,t+7,7,2026-12-29,DEL,HYD,IndiGo,5:10 AM,10:25 AM,315,1,9398.0,GoogleFlights-Aggregator,5 hr 15 min
+2026-12-22T10:37:22.495526,t+7,7,2026-12-29,DEL,HYD,IndiGo,7:05 AM,11:50 AM,285,1,9398.0,GoogleFlights-Aggregator,4 hr 45 min
+2026-12-22T10:37:22.495526,t+7,7,2026-12-29,DEL,HYD,IndiGo,7:30 AM,1:10 PM,340,1,9398.0,GoogleFlights-Aggregator,5 hr 40 min
+2026-12-22T10:37:22.495526,t+7,7,2026-12-29,DEL,HYD,Air India,10:00 PM,12:15 AM+1,135,0,9589.0,GoogleFlights-Aggregator,2 hr 15 min
+2026-12-22T10:37:22.495526,t+7,7,2026-12-29,DEL,HYD,Air India,11:00 PM,1:15 AM+1,135,0,9589.0,GoogleFlights-Aggregator,2 hr 15 min
+2026-12-22T10:37:22.495526,t+7,7,2026-12-29,DEL,HYD,IndiGo,5:50 AM,7:45 AM,115,0,9718.0,GoogleFlights-Aggregator,1 hr 55 min
+2026-12-22T10:37:22.495526,t+7,7,2026-12-29,DEL,HYD,IndiGo,9:00 PM,11:20 PM,140,0,9718.0,GoogleFlights-Aggregator,2 hr 20 min
+2026-12-22T10:37:22.495526,t+7,7,2026-12-29,DEL,HYD,Air India,3:30 PM,5:45 PM,135,0,9752.0,GoogleFlights-Aggregator,2 hr 15 min
+2026-12-22T10:37:22.495526,t+7,7,2026-12-29,DEL,HYD,Air India,7:05 AM,9:20 AM,135,0,9752.0,GoogleFlights-Aggregator,2 hr 15 min
+2026-12-22T10:37:22.495526,t+7,7,2026-12-29,DEL,HYD,Air India,11:30 AM,1:50 PM,140,0,9752.0,GoogleFlights-Aggregator,2 hr 20 min
+2026-12-22T10:37:22.495526,t+7,7,2026-12-29,DEL,HYD,Air India,2:00 PM,4:20 PM,140,0,9752.0,GoogleFlights-Aggregator,2 hr 20 min
+2026-12-22T10:37:22.495526,t+7,7,2026-12-29,DEL,HYD,Air India,6:00 PM,8:15 PM,135,0,9752.0,GoogleFlights-Aggregator,2 hr 15 min
+2026-12-22T10:37:22.495526,t+7,7,2026-12-29,DEL,HYD,Air India,7:30 PM,9:45 PM,135,0,9752.0,GoogleFlights-Aggregator,2 hr 15 min
+2026-12-22T10:37:22.495526,t+7,7,2026-12-29,DEL,HYD,IndiGo,4:55 AM,7:10 AM,135,0,10224.0,GoogleFlights-Aggregator,2 hr 15 min
+2026-12-22T10:37:22.495526,t+7,7,2026-12-29,DEL,HYD,IndiGo,1:30 PM,3:45 PM,135,0,10224.0,GoogleFlights-Aggregator,2 hr 15 min
+2026-12-22T10:37:22.495526,t+7,7,2026-12-29,DEL,HYD,IndiGo,10:30 PM,12:45 AM+1,135,0,10224.0,GoogleFlights-Aggregator,2 hr 15 min
+2026-12-22T10:37:22.495526,t+7,7,2026-12-29,DEL,HYD,Akasa Air,2:20 PM,4:45 PM,145,0,10308.0,GoogleFlights-Aggregator,2 hr 25 min
+2026-12-22T10:37:22.495526,t+7,7,2026-12-29,DEL,HYD,Air India,9:35 AM,11:55 AM,140,0,10702.0,GoogleFlights-Aggregator,2 hr 20 min
+2026-12-22T10:37:22.495526,t+7,7,2026-12-29,DEL,HYD,IndiGo,2:20 AM,4:20 AM,120,0,10763.0,GoogleFlights-Aggregator,2 hr
+2026-12-22T10:37:22.495526,t+7,7,2026-12-29,DEL,HYD,IndiGo,6:30 AM,8:45 AM,135,0,10763.0,GoogleFlights-Aggregator,2 hr 15 min
+2026-12-22T10:37:22.495526,t+7,7,2026-12-29,DEL,HYD,IndiGo,8:50 AM,11:00 AM,130,0,10763.0,GoogleFlights-Aggregator,2 hr 10 min
+2026-12-22T10:37:22.495526,t+7,7,2026-12-29,DEL,HYD,IndiGo,10:00 AM,12:15 PM,135,0,10763.0,GoogleFlights-Aggregator,2 hr 15 min
+2026-12-22T10:37:22.495526,t+7,7,2026-12-29,DEL,HYD,IndiGo,2:50 PM,5:05 PM,135,0,10763.0,GoogleFlights-Aggregator,2 hr 15 min
+2026-12-22T10:37:22.495526,t+7,7,2026-12-29,DEL,HYD,IndiGo,7:45 PM,10:00 PM,135,0,10763.0,GoogleFlights-Aggregator,2 hr 15 min
+2026-12-22T10:37:22.495526,t+7,7,2026-12-29,DEL,HYD,IndiGo,6:15 PM,8:30 PM,135,0,11334.0,GoogleFlights-Aggregator,2 hr 15 min
+2026-12-22T10:37:22.495526,t+7,7,2026-12-29,DEL,HYD,IndiGo,4:20 PM,6:35 PM,135,0,11942.0,GoogleFlights-Aggregator,2 hr 15 min
+2026-12-22T10:37:22.495526,t+7,7,2026-12-29,DEL,HYD,IndiGo,11:45 AM,2:00 PM,135,0,12589.0,GoogleFlights-Aggregator,2 hr 15 min
+2026-12-22T10:37:22.495526,t+7,7,2026-12-29,DEL,HYD,Akasa Air,8:35 PM,10:55 PM,140,0,13156.0,GoogleFlights-Aggregator,2 hr 20 min
